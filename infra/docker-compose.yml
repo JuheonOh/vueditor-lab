@@ -6,7 +6,7 @@ services:
     environment:
       API_HOST: 0.0.0.0
       API_PORT: 3000
-      RUN_TIMEOUT_MS: 5000
+      RUN_TIMEOUT_MS: 10000
       RUN_MEMORY_MB: 256
       RUN_QUEUE_CONCURRENCY: 1
       SNIPPET_TTL_MS: 86400000

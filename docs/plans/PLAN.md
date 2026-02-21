@@ -82,7 +82,7 @@
 - 저장소
   - in-memory Map + TTL 클리너(60초 주기), snippet TTL 24시간
 - Docker 실행 정책
-  - `--network none`, 메모리 256MB, timeout 5초, 비루트 사용자, 읽기 전용 루트
+  - `--network none`, 메모리 256MB, timeout 10초, 비루트 사용자, 읽기 전용 루트
 - 언어별 실행 명령
   - JS: `node main.js`
   - TS: `tsx main.ts`

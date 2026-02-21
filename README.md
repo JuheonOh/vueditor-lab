@@ -43,3 +43,7 @@ pnpm dev
 ## 단일 서버 배포
 
 단일 서버 배포 절차는 `infra/README.md`를 참고하세요.
+
+## 문서
+
+설계/계획 문서 목록은 `docs/README.md`를 참고하세요.
