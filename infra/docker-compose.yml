@@ -1,0 +1,29 @@
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: apps/api/Dockerfile
+    environment:
+      API_HOST: 0.0.0.0
+      API_PORT: 3000
+      RUN_TIMEOUT_MS: 5000
+      RUN_MEMORY_MB: 256
+      RUN_QUEUE_CONCURRENCY: 1
+      SNIPPET_TTL_MS: 86400000
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ..
+      dockerfile: apps/web/Dockerfile
+      args:
+        VITE_API_BASE: /api/v1
+    depends_on:
+      - api
+    ports:
+      - "80:80"
+    restart: unless-stopped

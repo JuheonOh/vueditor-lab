@@ -1,0 +1,33 @@
+{
+  "name": "web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "test": "vitest run",
+    "lint": "vue-tsc --noEmit -p tsconfig.app.json",
+    "format": "echo \"format not configured\""
+  },
+  "dependencies": {
+    "lucide-vue-next": "^0.482.0",
+    "monaco-editor": "^0.52.2",
+    "vue": "^3.5.25",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@types/node": "^24.10.1",
+    "@vitejs/plugin-vue": "^6.0.2",
+    "@vue/tsconfig": "^0.8.1",
+    "@vue/test-utils": "^2.4.6",
+    "jsdom": "^26.0.0",
+    "tailwindcss": "^4.0.9",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1",
+    "vitest": "^3.0.8",
+    "vue-tsc": "^3.1.5"
+  }
+}

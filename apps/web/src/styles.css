@@ -1,0 +1,179 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", "Pretendard", "Noto Sans KR", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  --retro-50: #f4f6f8;
+  --retro-100: #e4eaee;
+  --retro-200: #f8e16c;
+  --retro-300: #a7f3d0;
+  --retro-400: #98a5ae;
+  --retro-500: #7c8b94;
+  --retro-600: #3d4d55;
+  --retro-700: #27343a;
+  --retro-800: #162126;
+  --retro-900: #0f191d;
+  --retro-950: #0a1215;
+  --retro-980: #070d10;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  color: var(--retro-100);
+  background:
+    radial-gradient(circle at 12% 18%, rgba(248, 225, 108, 0.12), transparent 30%),
+    radial-gradient(circle at 88% 4%, rgba(167, 243, 208, 0.1), transparent 25%),
+    linear-gradient(180deg, #091317 0%, #070d10 100%);
+}
+
+.retro-grid {
+  background-image:
+    linear-gradient(rgba(124, 139, 148, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(124, 139, 148, 0.08) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+.card-shell {
+  border: 1px solid var(--retro-700);
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(18, 33, 38, 0.9) 0%, rgba(10, 18, 21, 0.9) 100%);
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  padding: 16px;
+}
+
+.input-shell {
+  width: 100%;
+  border: 1px solid var(--retro-600);
+  border-radius: 10px;
+  background: rgba(8, 14, 17, 0.9);
+  color: var(--retro-100);
+  font-size: 14px;
+  padding: 10px 12px;
+  transition: border-color 120ms ease;
+}
+
+.input-shell:focus-visible {
+  outline: none;
+  border-color: var(--retro-200);
+}
+
+.output-shell {
+  margin: 0;
+  min-height: 300px;
+  border: 1px solid var(--retro-700);
+  border-radius: 10px;
+  background: #050a0d;
+  color: #d8e2e8;
+  padding: 12px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  overflow: auto;
+  white-space: pre-wrap;
+  line-height: 1.5;
+}
+
+.badge {
+  border-radius: 999px;
+  border: 1px solid var(--retro-600);
+  background: rgba(61, 77, 85, 0.3);
+  color: var(--retro-100);
+  padding: 3px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.badge-success {
+  border-color: rgba(72, 187, 120, 0.7);
+  background: rgba(72, 187, 120, 0.22);
+}
+
+.badge-danger {
+  border-color: rgba(248, 113, 113, 0.7);
+  background: rgba(248, 113, 113, 0.2);
+}
+
+.badge-warning {
+  border-color: rgba(251, 191, 36, 0.8);
+  background: rgba(251, 191, 36, 0.2);
+}
+
+.badge-info {
+  border-color: rgba(125, 211, 252, 0.7);
+  background: rgba(125, 211, 252, 0.2);
+}
+
+.text-retro-50 {
+  color: var(--retro-50);
+}
+.text-retro-100 {
+  color: var(--retro-100);
+}
+.text-retro-200 {
+  color: var(--retro-200);
+}
+.text-retro-300 {
+  color: var(--retro-300);
+}
+.text-retro-400 {
+  color: var(--retro-400);
+}
+.text-retro-500 {
+  color: var(--retro-500);
+}
+
+.bg-retro-800 {
+  background-color: var(--retro-800);
+}
+.bg-retro-900 {
+  background-color: var(--retro-900);
+}
+.bg-retro-950 {
+  background-color: var(--retro-950);
+}
+.bg-retro-980 {
+  background-color: var(--retro-980);
+}
+
+.border-retro-200 {
+  border-color: var(--retro-200);
+}
+.border-retro-400 {
+  border-color: var(--retro-400);
+}
+.border-retro-600 {
+  border-color: var(--retro-600);
+}
+.border-retro-700 {
+  border-color: var(--retro-700);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card-shell {
+    animation: card-in 220ms ease-out;
+  }
+}
+
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
